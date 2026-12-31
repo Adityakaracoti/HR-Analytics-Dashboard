@@ -63,15 +63,15 @@ The dashboard includes the following slicers:
 - ## 📊 Dashboard
  -  ## 📁 Project Files
 
-📊 [Download Power BI Dashboard](Dashboard/HR_Analytics_Dashboard.pbix)
+📊 [Download Power BI Dashboard](HR_Analytics_Dashboard.pbix)
 
-📂 [Download Excel Dataset](Data/HR_Analytics_Dataset.xlsx)
+📂 [Download Excel Dataset](HR%20analytics%20project%20power%20bi.xlsx)
 
-- [View Dashboard Screenshot](Screenshots/HR_Analytics_Dashboard.png) – Dashboard preview.
+- [View Dashboard Screenshot](Screenshot%202026-12-31%20192451.png) – Dashboard preview.
   
 
 ## How to View This Project
-1. Download the [Download Power BI Dashboard](Dashboard/HR_Analytics_Dashboard.pbix) file.
+1. Download the [Download Power BI Dashboard](HR_Analytics_Dashboard.pbix) file.
 2. Install Microsoft Power BI Desktop.
 3. Open the downloaded file in Power BI Desktop.
 4. Explore the interactive dashboard and visualizations.
