@@ -5,10 +5,9 @@ This project presents an interactive HR Analytics Dashboard developed using Micr
 The dashboard focuses on analyzing employee attrition, job satisfaction, employee demographics, and workforce trends to help understand employee retention patterns.
 
 ## Dashboard Preview
-[View Dashboard Screenshot](Screenshots/HR_Analytics_Dashboard.png)
+[View Dashboard Screenshot](Screenshot%202026-12-31%20192451.png)
 
 ## Key Performance Indicators (KPIs)
-
 | KPI | Value |
 |---|---:|
 | Total Employees | 1,470 |
