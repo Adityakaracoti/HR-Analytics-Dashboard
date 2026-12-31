@@ -5,7 +5,7 @@ This project presents an interactive HR Analytics Dashboard developed using Micr
 The dashboard focuses on analyzing employee attrition, job satisfaction, employee demographics, and workforce trends to help understand employee retention patterns.
 
 ## Dashboard Preview
-[HR Analytics Dashboard](Screenshots/HR_Analytics_Dashboard.png)
+[View Dashboard Screenshot](Screenshots/HR_Analytics_Dashboard.png)
 
 ## Key Performance Indicators (KPIs)
 
@@ -61,9 +61,14 @@ The dashboard includes the following slicers:
 
 ## Project Files
 - ## 📊 Dashboard
- -  [Download Power BI Dashboard](Dashboard/HR_Analytics_Dashboard.pbix) – Power BI dashboard file.
+ -  ## 📁 Project Files
+
+📊 [Download Power BI Dashboard](Dashboard/HR_Analytics_Dashboard.pbix)
+
+📂 [Download Excel Dataset](Data/HR_Analytics_Dataset.xlsx)
+
 - [View Dashboard Screenshot](Screenshots/HR_Analytics_Dashboard.png) – Dashboard preview.
-- [Download Excel Dataset](Data/HR_Analytics_Dataset.xlsx – Dataset, if publicly shareable.
+  
 
 ## How to View This Project
 1. Download the [Download Power BI Dashboard](Dashboard/HR_Analytics_Dashboard.pbix) file.
